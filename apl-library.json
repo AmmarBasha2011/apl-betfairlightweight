@@ -3,7 +3,7 @@
  "package": "betfairlightweight",
  "version": "1.0.0",
  "title": "مكتبة betfairlightweight للغة APL",
- "description": "مكتبة betfairlightweight للغة APL. كلمات عربية للغة APL تلف حزمة betfairlightweight.",
+ "description": "التعامل مع واجهة Betfair بأسماء عربية: مفتاح التطبيق وجلسة الاتصال والطلبات.",
  "entry": "betfairlightweight_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
